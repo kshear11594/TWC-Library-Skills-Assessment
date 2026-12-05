@@ -102,25 +102,13 @@ Visit My Rentals to see and check in the books you currently have.
 Librarians can also create, edit, and delete books and open All Rentals to see every checked-out book.
 ---
 Tech Stack
-> Replace with the technologies used in your project.
-Frontend: e.g., React, Vue, Angular
-Backend: e.g., Node.js / Express, Django, Spring Boot
-Database: e.g., PostgreSQL, MongoDB
-Authentication: e.g., JWT, sessions
+Frontend: 
+Backend: 
+Database:
+Authentication: 
 ---
 Project Structure
-> Adjust to reflect your actual layout.
-```
-├── client/          # Frontend application
-├── server/          # Backend API
-│   ├── routes/
-│   ├── controllers/
-│   ├── models/
-│   └── middleware/
-├── .env.example     # Example environment variables
-└── README.md
-```
----
+
 Contributing
 Fork the repository.
 Create a feature branch: `git checkout -b feature/your-feature`.
