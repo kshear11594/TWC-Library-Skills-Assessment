@@ -151,7 +151,6 @@ The app will be available at `http://localhost:3000` (update if your port differ
 
 ## Project Structure
 
-> Adjust to reflect your actual layout.
 
 ```
 ├── client/          # Frontend application
