@@ -89,10 +89,9 @@ A web application for browsing, searching, renting, and reviewing library books.
 
 ### Prerequisites
 
-> Update this section to match your stack.
 
 - [Node.js](https://nodejs.org/) (v18 or later) and npm
-- A database (e.g., PostgreSQL, MySQL, or MongoDB)
+- A database
 
 ### Installation
 
@@ -143,10 +142,10 @@ The app will be available at `http://localhost:3000` (update if your port differ
 
 > Replace with the technologies used in your project.
 
-- **Frontend:** _e.g., React, Vue, Angular_
-- **Backend:** _e.g., Node.js / Express, Django, Spring Boot_
-- **Database:** _e.g., PostgreSQL, MongoDB_
-- **Authentication:** _e.g., JWT, sessions_
+- **Frontend:** 
+- **Backend:** 
+- **Database:** 
+- **Authentication:** 
 
 ---
 
